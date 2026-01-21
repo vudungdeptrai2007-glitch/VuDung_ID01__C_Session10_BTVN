@@ -1,0 +1,128 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+
+body {
+    background: #f6f3ee;
+    color: #333;
+}
+
+
+.hero {
+    height: 90vh;
+    background: url("Section (1).png")
+        center/cover no-repeat;
+    position: relative;
+}
+
+.hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(0,0,0,0.45);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    text-align: center;
+}
+
+.hero-overlay h1 {
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+
+.hero-overlay p {
+    font-size: 16px;
+}
+
+
+.features {
+    max-width: 1100px;
+    margin: -80px auto 60px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+}
+
+.feature-card {
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+.feature-card img {
+    width: 100%;
+    height: 140px;
+    object-fit: cover;
+}
+
+.feature-card h3 {
+    margin-top: 10px;
+    font-size: 15px;
+}
+
+.feature-card p {
+    font-size: 13px;
+    color: #666;
+    margin-bottom: 12px;
+}
+
+
+.reservation {
+    background: #8b0000;
+    color: white;
+    padding: 50px 20px;
+    text-align: center;
+}
+
+.reservation h2 {
+    font-size: 26px;
+    margin-bottom: 8px;
+}
+
+.reservation p {
+    font-size: 14px;
+    margin-bottom: 25px;
+}
+
+.reservation-form {
+    max-width: 700px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+}
+
+.reservation-form input,
+.reservation-form select {
+    padding: 10px;
+    border-radius: 6px;
+    border: none;
+    outline: none;
+}
+
+.reservation-form button {
+    grid-column: span 3;
+    padding: 12px;
+    background: white;
+    color: #8b0000;
+    border-radius: 20px;
+    border: none;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+
+footer {
+    background: #1c1c1c;
+    color: #aaa;
+    text-align: center;
+    padding: 15px;
+    font-size: 13px;
+}

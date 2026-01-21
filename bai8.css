@@ -1,0 +1,149 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", serif;
+}
+
+body {
+    background: #fff;
+    color: #333;
+}
+
+/* HEADER */
+.header {
+    background: #111;
+    color: #d4af37;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 60px;
+    border-bottom: 2px solid #d4af37;
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.header nav a {
+    color: #eee;
+    text-decoration: none;
+    margin-left: 25px;
+    font-size: 14px;
+}
+
+.header nav a:hover {
+    color: #d4af37;
+}
+
+/* HERO */
+.hero {
+    height: 85vh;
+    background: url("1\ \(5\).png")
+        center/cover no-repeat;
+    position: relative;
+}
+
+.hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(0,0,0,0.55);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+}
+
+.hero-overlay h1 {
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+
+.hero-overlay p {
+    font-size: 15px;
+    line-height: 1.6;
+    margin-bottom: 25px;
+    max-width: 600px;
+}
+
+.hero-overlay button {
+    background: #d4af37;
+    color: black;
+    border: none;
+    padding: 12px 28px;
+    border-radius: 30px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* FEATURED */
+.featured {
+    padding: 70px 40px;
+    text-align: center;
+}
+
+.featured h2 {
+    font-size: 28px;
+}
+
+.line {
+    display: block;
+    width: 60px;
+    height: 3px;
+    background: #d4af37;
+    margin: 12px auto 40px;
+}
+
+.dish-list {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.dish {
+    width: 230px;
+    height: 160px;
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+.dish img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* ABOUT */
+.about {
+    background: #111;
+    color: #d4af37;
+    padding: 70px 20px;
+    text-align: center;
+}
+
+.about h2 {
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+
+.about p {
+    max-width: 700px;
+    margin: auto;
+    font-size: 14px;
+    line-height: 1.8;
+    color: #ddd;
+}
+
+/* FOOTER */
+footer {
+    background: #000;
+    color: #777;
+    text-align: center;
+    padding: 15px;
+    font-size: 13px;
+}

@@ -1,0 +1,27 @@
+.menu{
+    text-align: center;
+            display:flex;
+    flex-direction: row; 
+        justify-content: center;
+        margin-top: 2%;
+}
+
+.food{
+    border-style: solid;
+    border-width: 2px;
+    border-radius: 20px;
+    width:250px;
+    height: 200px;
+    border-color: rgb(0, 0, 0);
+    justify-content: center;
+    margin-left: 3%;
+    box-shadow: 3px 3px rgb(163, 163, 163) ;
+}
+.food img{
+    width:70%;
+     height: 60%;
+    object-fit: cover;
+    text-align: center;
+    margin-top: 10%;
+    border-radius:10px;
+}
